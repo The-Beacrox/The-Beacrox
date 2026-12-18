@@ -1,11 +1,10 @@
 # Hi, I'm Nguyễn Trần Quang 👋
 
-### IC Design student · Physical Design (place & route, timing closure) · Ho Chi Minh City, Vietnam
+### IC Design Student · Physical Design · Timing Closure · Low-Power Implementation
 
-Third-year **Semiconductor IC Design** student at FPT University (GPA 8.4/10).
-I take digital blocks from netlist to routed layout with **Synopsys ICC2** and **Cadence Innovus**, and close
-timing by hand when the tool stops. I'm looking for a **Physical Design internship**; long term I want to work on
-full-chip integration, power optimization and timing signoff.
+I'm a **Semiconductor IC Design student** interested in taking digital designs from netlist to a clean, routed layout.
+
+My current focus is on **place & route, timing closure and low-power (UPF) implementation**, with ICC2 and Innovus.
 
 <p align="left">
 <a href="https://www.linkedin.com/in/quang-nguyen-tran"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
