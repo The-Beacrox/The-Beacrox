@@ -1,6 +1,6 @@
 # Hi, I'm Nguyễn Trần Quang 👋
 
-### IC Design Student · Physical Design · Timing Closure · Low-Power Implementation
+### IC Design Student · Physical Design
 
 I'm a **Semiconductor IC Design student** interested in taking digital designs from netlist to a clean, routed layout.
 
