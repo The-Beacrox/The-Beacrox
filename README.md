@@ -6,9 +6,7 @@ I'm a **Semiconductor IC Design student** interested in taking digital designs f
 
 My current focus is on **place & route, timing closure and low-power (UPF) implementation**, with ICC2 and Innovus.
 
-<p align="left">
-<a href="https://www.linkedin.com/in/quang-nguyen-tran"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-</p>
+
 
 ---
 
